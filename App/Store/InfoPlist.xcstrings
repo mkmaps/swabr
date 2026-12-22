@@ -1,0 +1,237 @@
+{
+  "sourceLanguage": "de",
+  "strings": {
+    "NSDesktopFolderUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swabr hledá na Ploše staré instalační soubory, například .dmg a .pkg, a v analýze úložiště ukazuje, kolik místa její obsah zabírá. Smaže se jen to, co vyberete."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swabr sucht auf dem Schreibtisch nach alten Installationsdateien, zum Beispiel .dmg und .pkg, und zeigt in der Speicheranalyse, was dort wie viel Platz belegt. Gelöscht wird nur, was du auswählst."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το Swabr αναζητά στο Γραφείο παλιά αρχεία εγκατάστασης, για παράδειγμα .dmg και .pkg, και δείχνει στην ανάλυση αποθήκευσης πόσο χώρο καταλαμβάνει το περιεχόμενό του. Διαγράφονται μόνο όσα επιλέγετε."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swabr looks on your Desktop for old installer files, for example .dmg and .pkg, and shows in the storage analysis how much space the items there take up. Only what you select is deleted."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swabr busca en el Escritorio archivos de instalación antiguos, por ejemplo .dmg y .pkg, y muestra en el análisis del almacenamiento cuánto espacio ocupa su contenido. Solo se elimina lo que selecciones."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swabr recherche sur le Bureau d’anciens fichiers d’installation, par exemple .dmg et .pkg, et indique dans l’analyse du stockage l’espace occupé par son contenu. Seuls les éléments que vous sélectionnez sont supprimés."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swabr na Radnoj površini traži stare instalacijske datoteke, na primjer .dmg i .pkg, i u analizi pohrane prikazuje koliko prostora zauzima njezin sadržaj. Briše se samo ono što odaberete."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A Swabr régi telepítőfájlokat, például .dmg és .pkg fájlokat keres az Íróasztalon, és a tárhelyelemzésben megmutatja, mennyi helyet foglal annak tartalma. Csak az törlődik, amit Ön kiválaszt."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swabr cerca sulla Scrivania vecchi file di installazione, ad esempio .dmg e .pkg, e mostra nell’analisi dello spazio quanto occupa il suo contenuto. Viene eliminato solo ciò che selezioni."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Swabr procura na Secretária ficheiros de instalação antigos, por exemplo .dmg e .pkg, e mostra na análise do armazenamento quanto espaço o conteúdo ocupa. Só é eliminado o que selecionar."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swabr caută pe Birou fișiere de instalare vechi, de exemplu .dmg și .pkg, și arată în analiza stocării cât spațiu ocupă conținutul acestuia. Se șterge doar ceea ce selectați."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swabr hľadá na Ploche staré inštalačné súbory, napríklad .dmg a .pkg, a v analýze úložiska ukazuje, koľko miesta jej obsah zaberá. Vymaže sa len to, čo vyberiete."
+          }
+        }
+      }
+    },
+    "NSDocumentsFolderUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swabr hledá ve složce Dokumenty staré instalační soubory a složky sestavení projektů, například .dmg nebo node_modules, a v analýze úložiště ukazuje, kolik místa její obsah zabírá. Smaže se jen to, co vyberete."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swabr sucht im Dokumente-Ordner nach alten Installationsdateien und Build-Ordnern von Projekten, zum Beispiel .dmg oder node_modules, und zeigt in der Speicheranalyse, was wie viel Platz belegt. Gelöscht wird nur, was du auswählst."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το Swabr αναζητά στον φάκελο «Έγγραφα» παλιά αρχεία εγκατάστασης και φακέλους build έργων, για παράδειγμα .dmg ή node_modules, και δείχνει στην ανάλυση αποθήκευσης πόσο χώρο καταλαμβάνει το περιεχόμενό του. Διαγράφονται μόνο όσα επιλέγετε."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swabr looks in your Documents folder for old installer files and build folders of projects, for example .dmg or node_modules, and shows in the storage analysis how much space the items there take up. Only what you select is deleted."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swabr busca en la carpeta Documentos archivos de instalación antiguos y carpetas de compilación de proyectos, por ejemplo .dmg o node_modules, y muestra en el análisis del almacenamiento cuánto espacio ocupa su contenido. Solo se elimina lo que selecciones."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swabr recherche dans le dossier Documents d’anciens fichiers d’installation et des dossiers de build de projets, par exemple .dmg ou node_modules, et indique dans l’analyse du stockage l’espace occupé par son contenu. Seuls les éléments que vous sélectionnez sont supprimés."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swabr u mapi Dokumenti traži stare instalacijske datoteke i mape izgradnje projekata, na primjer .dmg ili node_modules, i u analizi pohrane prikazuje koliko prostora zauzima njezin sadržaj. Briše se samo ono što odaberete."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A Swabr régi telepítőfájlokat és projektek build mappáit, például .dmg fájlokat vagy node_modules mappákat keres a Dokumentumok mappában, és a tárhelyelemzésben megmutatja, mennyi helyet foglal a mappa tartalma. Csak az törlődik, amit Ön kiválaszt."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swabr cerca nella cartella Documenti vecchi file di installazione e cartelle di build dei progetti, ad esempio .dmg o node_modules, e mostra nell’analisi dello spazio quanto occupa il suo contenuto. Viene eliminato solo ciò che selezioni."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Swabr procura na pasta Documentos ficheiros de instalação antigos e pastas de compilação de projetos, por exemplo .dmg ou node_modules, e mostra na análise do armazenamento quanto espaço o conteúdo ocupa. Só é eliminado o que selecionar."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swabr caută în dosarul Documente fișiere de instalare vechi și dosare de build ale proiectelor, de exemplu .dmg sau node_modules, și arată în analiza stocării cât spațiu ocupă conținutul acestuia. Se șterge doar ceea ce selectați."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swabr hľadá v priečinku Dokumenty staré inštalačné súbory a priečinky zostavení projektov, napríklad .dmg alebo node_modules, a v analýze úložiska ukazuje, koľko miesta jeho obsah zaberá. Vymaže sa len to, čo vyberiete."
+          }
+        }
+      }
+    },
+    "NSDownloadsFolderUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swabr hledá ve složce Stažené soubory staré instalační soubory, například .dmg a .pkg, a v analýze úložiště ukazuje, kolik místa její obsah zabírá. Smaže se jen to, co vyberete."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swabr sucht im Downloads-Ordner nach alten Installationsdateien, zum Beispiel .dmg und .pkg, und zeigt in der Speicheranalyse, was dort wie viel Platz belegt. Gelöscht wird nur, was du auswählst."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το Swabr αναζητά στον φάκελο «Λήψεις» παλιά αρχεία εγκατάστασης, για παράδειγμα .dmg και .pkg, και δείχνει στην ανάλυση αποθήκευσης πόσο χώρο καταλαμβάνει το περιεχόμενό του. Διαγράφονται μόνο όσα επιλέγετε."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swabr looks in your Downloads folder for old installer files, for example .dmg and .pkg, and shows in the storage analysis how much space the items there take up. Only what you select is deleted."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swabr busca en la carpeta Descargas archivos de instalación antiguos, por ejemplo .dmg y .pkg, y muestra en el análisis del almacenamiento cuánto espacio ocupa su contenido. Solo se elimina lo que selecciones."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swabr recherche dans le dossier Téléchargements d’anciens fichiers d’installation, par exemple .dmg et .pkg, et indique dans l’analyse du stockage l’espace occupé par son contenu. Seuls les éléments que vous sélectionnez sont supprimés."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swabr u mapi Preuzimanja traži stare instalacijske datoteke, na primjer .dmg i .pkg, i u analizi pohrane prikazuje koliko prostora zauzima njezin sadržaj. Briše se samo ono što odaberete."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A Swabr régi telepítőfájlokat, például .dmg és .pkg fájlokat keres a Letöltések mappában, és a tárhelyelemzésben megmutatja, mennyi helyet foglal a mappa tartalma. Csak az törlődik, amit Ön kiválaszt."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swabr cerca nella cartella Download vecchi file di installazione, ad esempio .dmg e .pkg, e mostra nell’analisi dello spazio quanto occupa il suo contenuto. Viene eliminato solo ciò che selezioni."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Swabr procura na pasta Transferências ficheiros de instalação antigos, por exemplo .dmg e .pkg, e mostra na análise do armazenamento quanto espaço o conteúdo ocupa. Só é eliminado o que selecionar."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swabr caută în dosarul Descărcări fișiere de instalare vechi, de exemplu .dmg și .pkg, și arată în analiza stocării cât spațiu ocupă conținutul acestuia. Se șterge doar ceea ce selectați."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swabr hľadá v priečinku Stiahnuté súbory staré inštalačné súbory, napríklad .dmg a .pkg, a v analýze úložiska ukazuje, koľko miesta jeho obsah zaberá. Vymaže sa len to, čo vyberiete."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

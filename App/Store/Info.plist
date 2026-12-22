@@ -24,6 +24,12 @@
 	<false/>
 	<key>LSApplicationCategoryType</key>
 	<string>public.app-category.utilities</string>
+	<key>NSDesktopFolderUsageDescription</key>
+	<string>Swabr sucht auf dem Schreibtisch nach alten Installationsdateien, zum Beispiel .dmg und .pkg, und zeigt in der Speicheranalyse, was dort wie viel Platz belegt. Gelöscht wird nur, was du auswählst.</string>
+	<key>NSDocumentsFolderUsageDescription</key>
+	<string>Swabr sucht im Dokumente-Ordner nach alten Installationsdateien und Build-Ordnern von Projekten, zum Beispiel .dmg oder node_modules, und zeigt in der Speicheranalyse, was wie viel Platz belegt. Gelöscht wird nur, was du auswählst.</string>
+	<key>NSDownloadsFolderUsageDescription</key>
+	<string>Swabr sucht im Downloads-Ordner nach alten Installationsdateien, zum Beispiel .dmg und .pkg, und zeigt in der Speicheranalyse, was dort wie viel Platz belegt. Gelöscht wird nur, was du auswählst.</string>
 	<key>NSHumanReadableCopyright</key>
 	<string>© 2026 mkmaps · MIT-Lizenz</string>
 </dict>
