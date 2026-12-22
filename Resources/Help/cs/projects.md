@@ -12,4 +12,4 @@ Ve výchozím nastavení: ~/dev, ~/Projekty, ~/GitHub, ~/Code a další běžné
 - Složky použité v posledních 7 dnech jsou označeny a nejsou předem vybrány (lze nastavit).
 
 ## Poté
-Každý řádek uvádí, jak složku obnovit (např. `npm install`, `cargo build`). Ve výchozím nastavení jsou trvale odstraněny; k dispozici je možnost „Přesunout do Koše“.
+Každý řádek uvádí, jak složku obnovit (např. `npm install`, `cargo build`). Ve výchozím nastavení jsou trvale odstraněny; k dispozici je možnost „Přesunout do Koše“. Ve verzi z App Storu je výchozí volbou Koš.

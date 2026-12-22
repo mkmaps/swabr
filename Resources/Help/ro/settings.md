@@ -6,7 +6,7 @@ Aspect (deschis/închis/sistem), limbă (una dintre cele 12 limbi sau ca sistemu
 ## Comportament
 | Setări | Implicit | Efect |
 |---|---|---|
-| Elemente șterse | permanent | Curățare șterge imediat sau mută în Coș |
+| Elemente șterse | permanent (App Store: Coș) | Curățare șterge imediat sau mută în Coș |
 | Goliți și Coșul de gunoi | activat | Curățarea golește Coșul de gunoi |
 | Preselectați „Verificați” | dezactivat | „Recomandate” selectează, de asemenea, intrările de culoare portocalie |
 | Rămășițe ale aplicațiilor eliminate după | 30 de zile | cât de vechi trebuie să fie fișierele rămase |

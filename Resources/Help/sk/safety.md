@@ -10,7 +10,7 @@ V každej sekcii sa najskôr zobrazí zoznam. Pred odstránením čohokoľvek sa
 | Uvoľnené miesto | po vyprázdnení | okamžite |
 | Používa | Odinštalovať, Úložisko, Inštalátory, Zoštíhliť, voliteľne Upratanie a Projekty | voliteľne Upratanie a Projekty |
 
-Upratanie a Projekty sa štandardne trvalo odstraňujú, pretože vyrovnávacia pamäť a zložky zostáv sa aj tak znovu vytvoria. Ako predvolené nastavenie vyberte Koš v časti Nastavenia → Správanie.
+Upratanie a Projekty sa štandardne trvalo odstraňujú, pretože vyrovnávacia pamäť a zložky zostáv sa aj tak znovu vytvoria. Ako predvolené nastavenie vyberte Koš v časti Nastavenia → Správanie. Vo verzii z App Store je predvolenou možnosťou Kôš.
 
 ## Viackrát skontrolované
 - K vymazaniu dochádza iba vo vašej domovskej zložke (a v prípade aplikácií v zložkách Aplikácie).

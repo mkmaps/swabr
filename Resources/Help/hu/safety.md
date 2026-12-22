@@ -10,7 +10,7 @@ Minden szakaszban először egy lista jelenik meg. Mielőtt bármit is eltávol�
 | Felszabadított hely | az ürítés után | azonnal |
 | Használja | Eltávolítás, Tárhely, Telepítők, Karcsúsítás, opcionálisan Tisztítás és Projektek | opcionálisan a Tisztítás és a Projektek menüpontok |
 
-A Tisztítás és a Projektek alapértelmezés szerint véglegesen törölnek, mivel a gyorsítótárak és a build mappák úgyis újra létrejönnek. Válassza ki a Kuka mappát alapértelmezettként a Beállítások → Viselkedés menüpont alatt.
+A Tisztítás és a Projektek alapértelmezés szerint véglegesen törölnek, mivel a gyorsítótárak és a build mappák úgyis újra létrejönnek. Válassza ki a Kuka mappát alapértelmezettként a Beállítások → Viselkedés menüpont alatt. Az App Store-változatban a Kuka az alapértelmezett.
 
 ## Többször ellenőrizve
 - A törlés kizárólag a saját mappádon belül történik (az alkalmazások esetében pedig az Alkalmazások mappában).

@@ -10,7 +10,7 @@ Every section shows a list first. Before anything is removed, a **review window*
 | Space freed | after emptying | immediately |
 | Used by | Uninstall, Storage, Installers, Slim Down, optionally Clean Up and Projects | optionally Clean Up and Projects |
 
-Clean Up and Projects delete permanently by default, because caches and build folders are recreated anyway. Choose the Trash as default under Settings → Behavior.
+Clean Up and Projects delete permanently by default, because caches and build folders are recreated anyway. Choose the Trash as default under Settings → Behavior. In the App Store edition, the Trash is the default.
 
 ## Checked several times
 - Deletion happens only inside your home folder (and, for apps, in the Applications folders).

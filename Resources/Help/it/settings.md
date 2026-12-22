@@ -6,7 +6,7 @@ Aspetto (chiaro/scuro/sistema), lingua (una tra 12 lingue o come quella del sist
 ## Comportamento
 | Impostazioni | Impostazioni predefinite | Effetto |
 |---|---|---|
-| Elementi eliminati | in modo permanente | Pulisci elimina immediatamente o sposta nel Cestino |
+| Elementi eliminati | in modo permanente (App Store: Cestino) | Pulisci elimina immediatamente o sposta nel Cestino |
 | Svuota anche il Cestino | on | Pulisci svuota il Cestino |
 | Preseleziona «Da verificare» | disattivato | "Consigliati" seleziona anche le voci in arancione |
 | Resti delle app rimosse dopo | 30 giorni | da quanto tempo devono risalire i file residui |

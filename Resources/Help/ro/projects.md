@@ -12,4 +12,4 @@ Implicit: ~/dev, ~/Proiecte, ~/GitHub, ~/Code și alte foldere obișnuite. Adău
 - Dosarele utilizate în ultimele 7 zile sunt marcate și nu sunt preselectate (setare ajustabilă).
 
 ## După aceea
-Fiecare rând indică modul de recuperare a folderului (de exemplu, `npm install`, `cargo build`). În mod implicit, acestea sunt șterse definitiv; este disponibilă opțiunea „Mutați în Coș”.
+Fiecare rând indică modul de recuperare a folderului (de exemplu, `npm install`, `cargo build`). În mod implicit, acestea sunt șterse definitiv; este disponibilă opțiunea „Mutați în Coș”. În versiunea din App Store, Coșul este opțiunea implicită.

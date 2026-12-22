@@ -12,4 +12,4 @@ Predvolene: ~/dev, ~/Projekty, ~/GitHub, ~/Code a ďalšie bežné zložky. Vlas
 - Zložky použité za posledných 7 dní sú označené a nie sú predvolené (možnosť nastavenia).
 
 ## Potom
-V každom riadku je uvedené, ako zložku obnoviť (napr. `npm install`, `cargo build`). Predvolene sa zložky trvalo odstránia; k dispozícii je možnosť „Presunúť do Koša“.
+V každom riadku je uvedené, ako zložku obnoviť (napr. `npm install`, `cargo build`). Predvolene sa zložky trvalo odstránia; k dispozícii je možnosť „Presunúť do Koša“. Vo verzii z App Store je predvolenou možnosťou Kôš.

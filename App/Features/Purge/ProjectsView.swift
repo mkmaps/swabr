@@ -11,7 +11,7 @@ final class ProjectsModel {
     var selected: Set<String> = [] { didSet { if scanned { recordSummary() } } }
     var scanning = false
     var scanned = false
-    var toTrash = false
+    var toTrash = Edition.defaultCleanMode == .trash
     var result: CleanReport?
 
     var projects: [(project: String, items: [ProjectArtifact])] {

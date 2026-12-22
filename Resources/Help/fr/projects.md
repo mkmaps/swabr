@@ -12,4 +12,4 @@ Par défaut : ~/dev, ~/Projects, ~/GitHub, ~/Code et d’autres dossiers courant
 - Les dossiers utilisés au cours des 7 derniers jours sont signalés et ne sont pas présélectionnés (paramètre réglable).
 
 ## Par la suite
-Chaque ligne indique comment récupérer le dossier (par exemple, `npm install`, `cargo build`). Par défaut, ils sont supprimés définitivement ; l’option « Placer dans la Corbeille à la place » est disponible.
+Chaque ligne indique comment récupérer le dossier (par exemple, `npm install`, `cargo build`). Par défaut, ils sont supprimés définitivement ; l’option « Placer dans la Corbeille à la place » est disponible. Dans la version App Store, la Corbeille est l’option par défaut.

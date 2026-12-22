@@ -6,7 +6,7 @@ Aparência (clara/escura/do sistema), idioma (um dos 12 idiomas disponíveis ou 
 ## Comportamento
 | Configuração | Predefinição | Efeito |
 |---|---|---|
-| Itens eliminados | permanentemente | A opção «Limpar» elimina imediatamente ou move para o Lixo |
+| Itens eliminados | permanentemente (App Store: Lixo) | A opção «Limpar» elimina imediatamente ou move para o Lixo |
 | Esvazie também o Lixo | ativado | «Limpar» esvazia o Caixote do Lixo |
 | Pré-selecione «Rever» | desativado | «Recomendados» também seleciona entradas a laranja |
 | Restos de aplicações removidas após | 30 dias | qual deve ser a antiguidade dos ficheiros residuais |

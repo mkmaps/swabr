@@ -10,7 +10,7 @@ Cada secção apresenta primeiro uma lista. Antes de qualquer elemento ser remov
 | Espaço libertado | após esvaziar | imediatamente |
 | Utilizado por | Desinstalar, Armazenamento, Instaladores, Reduzir, opcionalmente Limpar e Projetos | Opcionalmente: Limpar e Projetos |
 
-As funcionalidades «Limpar» e «Projetos» eliminam permanentemente por predefinição, uma vez que as pastas de cache e de compilação são recriadas de qualquer forma. Selecione o «Lixo» como predefinição em Definições → Comportamento.
+As funcionalidades «Limpar» e «Projetos» eliminam permanentemente por predefinição, uma vez que as pastas de cache e de compilação são recriadas de qualquer forma. Selecione o «Lixo» como predefinição em Definições → Comportamento. Na versão da App Store, o Lixo é a predefinição.
 
 ## Verificado várias vezes
 - A eliminação ocorre apenas dentro da sua pasta pessoal (e, no caso das aplicações, nas pastas «Aplicações»).

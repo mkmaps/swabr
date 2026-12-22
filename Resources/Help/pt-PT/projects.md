@@ -12,4 +12,4 @@ Por predefinição: ~/dev, ~/Projects, ~/GitHub, ~/Code e outras pastas habituai
 - As pastas utilizadas nos últimos 7 dias são assinaladas e não vêm pré-selecionadas (ajustável).
 
 ## Posteriormente
-Cada linha indica como recuperar a pasta (por exemplo, `npm install`, `cargo build`). Por predefinição, são eliminadas de forma definitiva; está disponível a opção «Mover para o Lixo».
+Cada linha indica como recuperar a pasta (por exemplo, `npm install`, `cargo build`). Por predefinição, são eliminadas de forma definitiva; está disponível a opção «Mover para o Lixo». Na versão da App Store, o Lixo é a predefinição.

@@ -6,7 +6,7 @@ Apariencia (clara/oscura/del sistema), idioma (uno de los 12 disponibles o igual
 ## Comportamiento
 | Configuración | Predeterminado | Efecto |
 |---|---|---|
-| Elementos eliminados | de forma permanente | Limpiar elimina al instante o traslada a la Papelera |
+| Elementos eliminados | de forma permanente (App Store: Papelera) | Limpiar elimina al instante o traslada a la Papelera |
 | Vacía también la Papelera | activado | «Limpiar» vacía la Papelera |
 | Preselecciona «Revisar» | desactivado | «Recomendados» también selecciona las entradas en naranja |
 | Restos de aplicaciones eliminadas después de | 30 días | cuánto tiempo deben llevar ahí los restos |

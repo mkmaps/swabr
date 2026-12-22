@@ -28,7 +28,7 @@ final class CleanModel {
     }
 
     init() {
-        mode = Cleaner.Mode(rawValue: UserDefaults.standard.string(forKey: "cleanMode") ?? "") ?? .permanent
+        mode = Cleaner.Mode(rawValue: UserDefaults.standard.string(forKey: "cleanMode") ?? "") ?? Edition.defaultCleanMode
     }
 
     var sections: [(name: String, items: [CleanItem])] {

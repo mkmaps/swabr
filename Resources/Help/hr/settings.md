@@ -6,7 +6,7 @@ Izgled (svijetao/tamni/sustavni), jezik (jedan od 12 jezika ili kao sustav, prim
 ## Ponašanje
 | Postavka | Zadano | Učinak |
 |---|---|---|
-| Izbrišane stavke | trajno | Čišćenje odmah briše ili premješta u Kantu za smeće |
+| Izbrišane stavke | trajno (App Store: Smeće) | Čišćenje odmah briše ili premješta u Kantu za smeće |
 | Prazni i kantu za smeće | uključeno | Čišćenje prazni kantu za smeće |
 | Predoznači "Provjerite" | isključeno | "Preporučeno" također odabire narančaste stavke |
 | Ostatci uklonjenih aplikacija nakon | 30 dana | koliko stari ostaci moraju biti |

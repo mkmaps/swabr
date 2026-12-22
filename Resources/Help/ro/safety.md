@@ -10,7 +10,7 @@ Fiecare secțiune afișează mai întâi o listă. Înainte ca ceva să fie elim
 | Spațiu eliberat | după golire | imediat |
 | Utilizat de | Dezinstalați, Spațiu, Programe de instalare, Reducere, opțional Curățare și Proiecte | opțional Curățare și Proiecte |
 
-Curățare și Proiecte șterg definitiv în mod implicit, deoarece cache-urile și folderele de compilare sunt oricum recreate. Alegeți Coșul de gunoi ca opțiune implicită în Configurări → Comportament.
+Curățare și Proiecte șterg definitiv în mod implicit, deoarece cache-urile și folderele de compilare sunt oricum recreate. Alegeți Coșul de gunoi ca opțiune implicită în Configurări → Comportament. În versiunea din App Store, Coșul este opțiunea implicită.
 
 ## Verificat de mai multe ori
 - Ștergerea are loc numai în folderul dvs. personal (iar, în cazul aplicațiilor, în folderul „Aplicații”).

@@ -12,4 +12,4 @@ Po zadanome: ~/dev, ~/Projekti, ~/GitHub, ~/Code i druge uobičajene mape. Dodaj
 - Mapama korištenima u posljednjih 7 dana postavljena je oznaka i nisu odabrane (može se promijeniti).
 
 ## Nakon toga
-Svaki redak navodi kako vratiti mapu (npr. `npm install`, `cargo build`). Zadano se trajno brišu; dostupna je opcija "Umjesto toga premjesti u smeće".
+Svaki redak navodi kako vratiti mapu (npr. `npm install`, `cargo build`). Zadano se trajno brišu; dostupna je opcija "Umjesto toga premjesti u smeće". U verziji iz trgovine App Store zadano je Smeće.

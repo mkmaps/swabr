@@ -10,7 +10,7 @@ Jeder Bereich zeigt zuerst eine Liste. Vor dem Entfernen erscheint ein **Prüffe
 | Speicher frei | erst nach dem Leeren | sofort |
 | Verwendet bei | Deinstallieren, Speicher, Installer, Verschlanken, wahlweise Aufräumen und Projekte | wahlweise Aufräumen und Projekte |
 
-Aufräumen und Projekte löschen standardmäßig endgültig, weil Caches und Build-Ordner ohnehin neu erzeugt werden. Unter Einstellungen → Verhalten stellst du den Papierkorb als Standard ein.
+Aufräumen und Projekte löschen standardmäßig endgültig, weil Caches und Build-Ordner ohnehin neu erzeugt werden. Unter Einstellungen → Verhalten stellst du den Papierkorb als Standard ein. In der App-Store-Version ist der Papierkorb der Standard.
 
 ## Mehrfach geprüft
 - Gelöscht wird nur innerhalb deines Benutzerordners (und bei Apps in den Programme-Ordnern).

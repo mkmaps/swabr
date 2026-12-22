@@ -10,7 +10,7 @@ Cada sección muestra primero una lista. Antes de eliminar nada, una **ventana d
 | Espacio liberado | tras vaciar | Inmediatamente |
 | Utilizado por | Desinstalar, Almacenamiento, Instaladores, Reducir, opcionalmente Limpiar y Proyectos | Opcionalmente, «Limpiar» y «Proyectos» |
 
-Las opciones «Limpiar» y «Proyectos» eliminan de forma permanente por defecto, ya que las cachés y las carpetas de compilación se vuelven a crear de todos modos. Elige la Papelera como opción predeterminada en Ajustes → Comportamiento.
+Las opciones «Limpiar» y «Proyectos» eliminan de forma permanente por defecto, ya que las cachés y las carpetas de compilación se vuelven a crear de todos modos. Elige la Papelera como opción predeterminada en Ajustes → Comportamiento. En la versión del App Store, la Papelera es la opción predeterminada.
 
 ## Comprobado varias veces
 - La eliminación solo se lleva a cabo dentro de tu carpeta de inicio (y, en el caso de las apps, en la carpeta «Aplicaciones»).

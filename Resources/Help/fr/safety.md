@@ -10,7 +10,7 @@ Chaque section affiche d’abord une liste. Avant toute suppression, une **fenê
 | Espace libéré | après le vidage | immédiatement |
 | Utilisé par | Désinstaller, Stockage, Programme d’installation, Alléger, Nettoyer (en option) et Projets | En option : Nettoyer et Projets |
 
-Les fonctions « Nettoyer » et « Projets » suppriment définitivement par défaut, car les caches et les dossiers de compilation sont de toute façon recréés. Choisissez la Corbeille comme option par défaut dans Réglages → Comportement.
+Les fonctions « Nettoyer » et « Projets » suppriment définitivement par défaut, car les caches et les dossiers de compilation sont de toute façon recréés. Choisissez la Corbeille comme option par défaut dans Réglages → Comportement. Dans la version App Store, la Corbeille est l’option par défaut.
 
 ## Vérifié à plusieurs reprises
 - La suppression s’effectue uniquement dans votre dossier de départ (et, pour les applications, dans le dossier « Applications »).

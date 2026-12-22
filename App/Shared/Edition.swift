@@ -16,6 +16,9 @@ enum Edition {
     static let tag = isStore ? "ST" : "OP"
     static let appName = "Swabr \(tag)"
 
+    /// The App Store edition moves things to the Trash unless the user chooses otherwise, as its store text says.
+    static let defaultCleanMode: Cleaner.Mode = isStore ? .trash : .permanent
+
     /// Source code and the Direct edition. Shown under "Über" in both editions, worded neutrally: App Review
     /// does not like apps that advertise other ways to get software, so there is no banner or prompt elsewhere.
     static let repositoryURL = URL(string: "https://github.com/mkmaps/swabr")!

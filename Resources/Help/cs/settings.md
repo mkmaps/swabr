@@ -6,7 +6,7 @@ Vzhled (světlý/tmavý/systémový), jazyk (jeden z 12 jazyků nebo podle syst�
 ## Chování
 | Nastavení | Výchozí nastavení | Účinek |
 |---|---|---|
-| Odstraněné položky | trvale | Úklid okamžitě smaže nebo přesune do Koše |
+| Odstraněné položky | trvale (App Store: Koš) | Úklid okamžitě smaže nebo přesune do Koše |
 | Vyprázdnit také koš | zapnuto | Úklid vyprázdní Koš |
 | Předvolba „Zkontrolovat“ | vypnuto | „Doporučené“ také vybírá oranžové položky |
 | Zbytky odstraněných aplikací po | 30 dní | jak staré musí být zbytky |

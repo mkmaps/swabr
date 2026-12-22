@@ -6,7 +6,7 @@ Vzhľad (svetlý/tmavý/systémový), jazyk (jeden z 12 jazykov alebo podľa sys
 ## Správanie
 | Nastavenie | Predvolené nastavenia | Účinok |
 |---|---|---|
-| Odstránené položky | natrvalo | Upratanie okamžite vymaže alebo presunie do Koša |
+| Odstránené položky | natrvalo (App Store: Kôš) | Upratanie okamžite vymaže alebo presunie do Koša |
 | Vyprázdniť aj koš | zapnuté | Upratanie vyprázdni koš |
 | Predvolte „Skontrolovať“ | vypnuté | „Odporúčané“ tiež vyberá oranžové položky |
 | Zvyšky odstránených aplikácií po | 30 dní | ako staré musia byť zvyšky |

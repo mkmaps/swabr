@@ -12,4 +12,4 @@ Por defecto: ~/dev, ~/Projects, ~/GitHub, ~/Code y otras carpetas habituales. A�
 - Las carpetas que se han usado en los últimos 7 días aparecen marcadas y no están preseleccionadas (se puede ajustar).
 
 ## Después
-Cada fila indica cómo recuperar la carpeta (p. ej., `npm install`, `cargo build`). Por defecto, se eliminan de forma definitiva; también puedes elegir la opción «Trasladar a la Papelera».
+Cada fila indica cómo recuperar la carpeta (p. ej., `npm install`, `cargo build`). Por defecto, se eliminan de forma definitiva; también puedes elegir la opción «Trasladar a la Papelera». En la versión del App Store, la Papelera es la opción predeterminada.

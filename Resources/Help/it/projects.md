@@ -12,4 +12,4 @@ Di default: ~/dev, ~/Projects, ~/GitHub, ~/Code e altre cartelle comuni. Aggiung
 - Le cartelle usate negli ultimi 7 giorni sono contrassegnate e non preselezionate (impostazione personalizzabile).
 
 ## In seguito
-Ogni riga indica come ripristinare la cartella (ad es. `npm install`, `cargo build`). Per impostazione predefinita vengono eliminate definitivamente; è disponibile l’opzione “Sposta nel Cestino”.
+Ogni riga indica come ripristinare la cartella (ad es. `npm install`, `cargo build`). Per impostazione predefinita vengono eliminate definitivamente; è disponibile l’opzione “Sposta nel Cestino”. Nella versione App Store, il Cestino è l’impostazione predefinita.

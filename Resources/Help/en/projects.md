@@ -12,4 +12,4 @@ By default: ~/dev, ~/Projects, ~/GitHub, ~/Code and other usual folders. Add you
 - Folders used in the last 7 days are marked and not preselected (adjustable).
 
 ## Afterwards
-Every row says how to get the folder back (e.g. `npm install`, `cargo build`). By default they are deleted permanently; "Move to Trash instead" is available.
+Every row says how to get the folder back (e.g. `npm install`, `cargo build`). By default they are deleted permanently; "Move to Trash instead" is available. In the App Store edition, the Trash is the default.

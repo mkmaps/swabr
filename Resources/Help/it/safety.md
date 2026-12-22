@@ -10,7 +10,7 @@ Ogni sezione mostra prima un elenco. Prima che qualcosa venga rimosso, una **fin
 | Spazio liberato | dopo lo svuotamento | immediatamente |
 | Utilizzato da | Disinstalla, Spazio di archiviazione, Programmi di installazione, Alleggerisci, opzionalmente Pulisci e Progetti | Opzionalmente: Pulisci e Progetti |
 
-Le opzioni “Pulisci” e “Progetti” eliminano definitivamente per impostazione predefinita, poiché le cache e le cartelle di compilazione vengono comunque ricreate. Scegli il Cestino come impostazione predefinita in Impostazioni → Comportamento.
+Le opzioni “Pulisci” e “Progetti” eliminano definitivamente per impostazione predefinita, poiché le cache e le cartelle di compilazione vengono comunque ricreate. Scegli il Cestino come impostazione predefinita in Impostazioni → Comportamento. Nella versione App Store, il Cestino è l’impostazione predefinita.
 
 ## Verificato più volte
 - L’eliminazione avviene solo all’interno della tua cartella Home (e, per le app, nella cartella Applicazioni).

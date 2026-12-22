@@ -129,7 +129,7 @@ struct GeneralSettingsView: View {
 
 /// Thresholds and defaults the user can change.
 struct BehaviorSettingsView: View {
-    @AppStorage("cleanMode") private var cleanMode = Cleaner.Mode.permanent.rawValue
+    @AppStorage("cleanMode") private var cleanMode = Edition.defaultCleanMode.rawValue
     @AppStorage(Prefs.Key.cleanEmptyTrash) private var emptyTrash = true
     @AppStorage(Prefs.Key.cleanPreselect) private var preselect = Preselect.none
     @AppStorage(Prefs.Key.orphanAgeDays) private var orphanDays = DynamicRules.defaultOrphanAgeDays

@@ -12,4 +12,4 @@ Standardmäßig: ~/dev, ~/Projects, ~/GitHub, ~/Code und weitere übliche Ordner
 - In den letzten 7 Tagen benutzte Ordner sind markiert und nicht vorausgewählt (einstellbar).
 
 ## Danach
-Jede Zeile sagt, wie man den Ordner zurückbekommt (z. B. `npm install`, `cargo build`). Standardmäßig wird endgültig gelöscht; „In den Papierkorb statt löschen“ ist wählbar.
+Jede Zeile sagt, wie man den Ordner zurückbekommt (z. B. `npm install`, `cargo build`). Standardmäßig wird endgültig gelöscht; „In den Papierkorb statt löschen“ ist wählbar. In der App-Store-Version ist der Papierkorb der Standard.

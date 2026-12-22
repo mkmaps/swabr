@@ -6,7 +6,7 @@ Appearance (light/dark/system), language (one of 12 languages or like the system
 ## Behavior
 | Setting | Default | Effect |
 |---|---|---|
-| Deleted items | permanently | Clean Up deletes right away or moves to the Trash |
+| Deleted items | permanently (App Store: Trash) | Clean Up deletes right away or moves to the Trash |
 | Empty the Trash too | on | Clean Up empties the Trash |
 | Preselect "Review" | off | "Recommended" also selects orange entries |
 | Leftovers of removed apps after | 30 days | how old leftovers must be |

@@ -3,10 +3,10 @@
 ## Deutsch
 
 **Untertitel** (max. 30)
-Mac aufräumen – sicher & klar
+Aufräumen – sicher & klar
 
 **Werbetext** (max. 170)
-Nichts wird ungefragt gelöscht: Du siehst jeden Ort, wählst selbst aus und alles landet im Papierkorb. Kostenlos, ohne Konto, ohne Tracking.
+Nichts wird ungefragt gelöscht: Du siehst jeden Ort und wählst selbst aus. Standard ist der Papierkorb. Kostenlos, ohne Konto, ohne Tracking.
 
 **Schlüsselwörter** (max. 100, durch Komma getrennt)
 aufräumen,speicher,cache,deinstallieren,festplatte,reinigen,optimieren,papierkorb,systemstatus,platz
@@ -17,7 +17,7 @@ Swabr bringt Ordnung auf deinen Mac – verständlich und ohne Risiko. Du siehst
 DU BEHÄLTST DIE KONTROLLE
 • Nach dem Scan ist nichts vorausgewählt. Du hakst an, was gehen soll – oder übernimmst mit einem Klick die Empfehlung.
 • „Auswahl ansehen“ zeigt jeden Ort, der gelöscht würde. „Geschützt“ zeigt, was Swabr bewusst stehen lässt, mit Grund.
-• Alles landet zuerst im Papierkorb und lässt sich zurückholen. Jede Aktion steht im Verlauf.
+• Standardmäßig landet Gelöschtes im Papierkorb und lässt sich zurückholen. Ausgenommen sind Einträge, die schon im Papierkorb liegen, und alte Fensterzustände. Jede Löschung steht im Verlauf.
 • Laufende Apps, deine Ausnahmen und Systembereiche bleiben immer unangetastet.
 
 AUFRÄUMEN
@@ -46,10 +46,10 @@ Swabr ist freie Software unter der MIT-Lizenz, in 12 Sprachen verfügbar und ben
 ## English
 
 **Subtitle** (max. 30)
-Clean up your Mac, safely
+Free up space safely
 
 **Promotional text** (max. 170)
-Nothing is deleted without asking: you see every location, choose yourself, and everything goes to the Trash. Free, no account, no tracking.
+Nothing is deleted without asking: you see every location and choose yourself. The Trash is the default. Free, no account, no tracking.
 
 **Keywords** (max. 100, comma-separated)
 cleaner,clean,storage,cache,uninstaller,disk,space,optimize,junk,maintenance,monitor,leftovers
@@ -60,7 +60,7 @@ Swabr tidies up your Mac – clearly and without risk. You see exactly what was 
 YOU STAY IN CONTROL
 • Nothing is preselected after a scan. Tick what should go – or take the recommendation with one click.
 • "View selection" shows every location that would be deleted. "Protected" shows what Swabr deliberately leaves alone, with the reason.
-• Everything goes to the Trash first and can be restored. Every action is listed in the history.
+• By default, deleted items go to the Trash and can be restored. The exceptions are items already in the Trash and old window states. Every deletion is listed in the history.
 • Running apps, your exceptions and system areas are never touched.
 
 CLEAN UP

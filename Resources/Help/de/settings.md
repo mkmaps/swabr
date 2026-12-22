@@ -6,7 +6,7 @@ Erscheinungsbild (Hell/Dunkel/System), Sprache (eine von 12 Sprachen oder wie da
 ## Verhalten
 | Einstellung | Standard | Wirkung |
 |---|---|---|
-| Gelöschtes | endgültig | Aufräumen löscht sofort oder legt in den Papierkorb |
+| Gelöschtes | endgültig (App Store: Papierkorb) | Aufräumen löscht sofort oder legt in den Papierkorb |
 | Papierkorb mit leeren | an | Aufräumen leert den Papierkorb |
 | „Prüfen“ vorauswählen | aus | „Empfohlen“ wählt auch orange Einträge |
 | Reste entfernter Apps nach | 30 Tagen | wie alt Reste sein müssen |

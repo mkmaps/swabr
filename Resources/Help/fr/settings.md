@@ -6,7 +6,7 @@ Apparence (clair/foncé/système), langue (l'une des 12 langues disponibles ou c
 ## Comportement
 | Paramètres | Par défaut | Effet |
 |---|---|---|
-| Éléments supprimés | de manière permanente | Nettoyer supprime immédiatement ou place dans la Corbeille |
+| Éléments supprimés | de manière permanente (App Store : Corbeille) | Nettoyer supprime immédiatement ou place dans la Corbeille |
 | Vider également la Corbeille | activé | Nettoyer vide la Corbeille |
 | Présélectionnez « À vérifier » | désactivé | « Recommandés » sélectionne également les entrées en orange |
 | Résidus d’applications supprimées après | 30 jours | depuis combien de temps les fichiers résiduels doivent-ils dater |

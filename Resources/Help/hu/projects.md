@@ -12,4 +12,4 @@ Alapértelmezés szerint: ~/dev, ~/Projektek, ~/GitHub, ~/Code és egyéb szoká
 - Az elmúlt 7 napban használt mappák meg vannak jelölve, de nincsenek előre kijelölve (beállítható).
 
 ## Utána
-Minden sorban szerepel, hogyan lehet a mappát visszaállítani (pl. `npm install`, `cargo build`). Alapértelmezés szerint véglegesen törlődnek; választható a „Áthelyezés a Kukába” opció.
+Minden sorban szerepel, hogyan lehet a mappát visszaállítani (pl. `npm install`, `cargo build`). Alapértelmezés szerint véglegesen törlődnek; választható a „Áthelyezés a Kukába” opció. Az App Store-változatban a Kuka az alapértelmezett.

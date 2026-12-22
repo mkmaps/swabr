@@ -6,7 +6,7 @@ Megjelenés (világos/sötét/rendszer), nyelv (12 nyelv közül választható v
 ## Viselkedés
 | Beállítások | Alapértelmezett | Hatás |
 |---|---|---|
-| Törölt elemek | véglegesen | A Tisztítás azonnal törli vagy Áthelyezés a Kukába történik az elemekkel kapcsolatban |
+| Törölt elemek | véglegesen (App Store: Kuka) | A Tisztítás azonnal törli vagy Áthelyezés a Kukába történik az elemekkel kapcsolatban |
 | A Lomtár tartalmát is ürítse ki | be | A Tisztítás gomb a Kuka kiürítését végzi el |
 | Jelölje be az „Ellenőrizendő” (Ellenőrizendő) lehetőséget | ki | Az „Ajánlott” gomb a narancssárga bejegyzéseket is kijelöli |
 | Az eltávolított alkalmazások maradványai | 30 nap | mennyire régi maradványfájlokról van szó |
